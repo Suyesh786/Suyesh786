@@ -1,16 +1,67 @@
-## Hi there 👋
+# Hi 👋 I'm Suyesh
 
-<!--
-**Suyesh786/Suyesh786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CSE Student (AI & ML)
+💻 I enjoy building interactive tools, algorithm visualizers, and experimenting with AI ideas.
+🚀 Currently improving my skills in Data Structures, Web Development, and Machine Learning
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 Currently Working On
+
+* DSA Pathfinding Visualizer
+* Algorithm practice on LeetCode
+* Building interactive web projects
+
+---
+
+## 🌱 Currently Learning
+
+* Data Structures and Algorithms
+* NumPy & Pandas
+* Machine Learning fundamentals
+
+---
+
+## 🛠 Tech Stack
+
+### Languages
+
+* C
+* Python
+* C++
+
+### Web
+
+* HTML
+* CSS
+* JavaScript
+
+### Tools
+
+* Git
+* GitHub
+* VS Code
+
+---
+
+## 📌 Featured Projects
+
+**DS Pathfinding Visualizer**
+Interactive visualization of pathfinding algorithms like BFS and DFS.
+
+**Vehicle Rental System**
+C++ based rental system with booking management and dashboard.
+
+**IDS Learning Portal**
+AI-powered learning portal with XP system and interactive modules.
+
+---
+
+## 📫 Connect With Me
+
+LinkedIn: https://www.linkedin.com/in/suyesh-karanam-008a07397/
+LeetCode: https://leetcode.com/u/Suyesh_karanam/
+
+---
+
+⭐ Always learning and building new things.
